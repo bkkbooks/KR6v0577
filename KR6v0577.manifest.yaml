@@ -18,17 +18,17 @@ editions:
 - short: TX
 assets:
   parts:
-  - {seq: 1, filename: KR6v0577_001.yaml, hash: 'sha256:f37f95dc89672d9757bb609ba8f8a20344ca50c6abb1472eba885f50ca32ff5a'}
-  - {seq: 2, filename: KR6v0577_002.yaml, hash: 'sha256:c80c6c9aa28380379308e7dd763e2518c085b0628e5a2753906a40c046012e8c'}
-  - {seq: 3, filename: KR6v0577_003.yaml, hash: 'sha256:c6fa098c2565227fa2d25492151206ed41cc48ac085279cafec8769ee3b93aa9'}
-  - {seq: 4, filename: KR6v0577_004.yaml, hash: 'sha256:459f772be59b00e2cf00ef4b5ba8d8c2c718243412ff1ee51ca5ef1cda39e246'}
-  - {seq: 5, filename: KR6v0577_005.yaml, hash: 'sha256:99d02fb659d3cad174cdf7b24e54f6798f6ff2158322ee5222970c4170fc1020'}
+  - {seq: 1, filename: KR6v0577_001.yaml, hash: 'sha256:98c577ee93d844e0125d616f9e352a3133b7fc05007e947741f53b1a35588d3b'}
+  - {seq: 2, filename: KR6v0577_002.yaml, hash: 'sha256:37e293d5531ae0b00192880435858fe89163ace0e476b1b72cdf3d0cdc813935'}
+  - {seq: 3, filename: KR6v0577_003.yaml, hash: 'sha256:9c5fcbf5da813cb686cdf823abb8d38c837cac0d7b099cd4d0f741e77f33d164'}
+  - {seq: 4, filename: KR6v0577_004.yaml, hash: 'sha256:8388d20ae462c979577dff79d0c58a652e21fcfd0948162ecdd81d78d4e1e380'}
+  - {seq: 5, filename: KR6v0577_005.yaml, hash: 'sha256:85eded8d3b2aac20779b41177f313febf5fb559ffc24d6ba72839fc96dc3ba21'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0577_001.markers.yaml, hash: 'sha256:3768c97905fe9788a44961b3df0aaaba47f990f3695998a26c8845d18d80a959'}
-  - {seq: 2, role: markers, filename: assets/KR6v0577_002.markers.yaml, hash: 'sha256:7ceac2bb192193bebefbd676f04a6fd099422385bff5aee20f757ba53e6bd021'}
-  - {seq: 3, role: markers, filename: assets/KR6v0577_003.markers.yaml, hash: 'sha256:1f264abb78aae2dcfc03954109a0bf797066e1b80b0c7edcf740b20a850a3d41'}
-  - {seq: 4, role: markers, filename: assets/KR6v0577_004.markers.yaml, hash: 'sha256:4cfbffe3329950c3515a9e700a94e1f377cb2475a14f02978ad310f934224c82'}
-  - {seq: 5, role: markers, filename: assets/KR6v0577_005.markers.yaml, hash: 'sha256:7a25c86f910e262866668b71277a477975f6a002ef6d3ea88916b4f6e7e0f6a2'}
+  - {seq: 1, role: markers, filename: assets/KR6v0577_001.markers.yaml, hash: 'sha256:56f05f6477e36db090a3d13de5714b3e743d46e1cf412919e12c6518ac990b1f'}
+  - {seq: 2, role: markers, filename: assets/KR6v0577_002.markers.yaml, hash: 'sha256:b3477df05f0af9702f03c189177edd327759a81b418d3610d09f8a830bc34830'}
+  - {seq: 3, role: markers, filename: assets/KR6v0577_003.markers.yaml, hash: 'sha256:688519d490772e9331b7f8b4a1f709cd30ca29daec99144b310152479986e3ca'}
+  - {seq: 4, role: markers, filename: assets/KR6v0577_004.markers.yaml, hash: 'sha256:cbd1509c8159a9ac56eeb35cd5905b553401159d4400ca8dfcf36942ee6349ba'}
+  - {seq: 5, role: markers, filename: assets/KR6v0577_005.markers.yaml, hash: 'sha256:4fe81422b724cf1e76188392eaa9193602ed4f4012d5a8b5a9bc7e9ef12698fc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -15260,7 +15260,4 @@ table_of_contents:
   label: 題潮音草舍詩偈
   type: mulu
   level: 1
-hash: sha256:b5e87cc91e5cf578751ff0bec6ccfbea3939f3922973ab0fde7fd1a1691e0261
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d5cbd59279fd6d9cbaacd217eeea9a087746b4ad47955fb15c1bbcff732bfb79
